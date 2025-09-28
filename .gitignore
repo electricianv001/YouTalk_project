@@ -1,0 +1,24 @@
+# редакторы / система
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# логи
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# сборки и кэш (если появятся)
+dist/
+build/
+.cache/
+.tmp/
+
+# зависимости (на будущее)
+node_modules/
+
+# ключи/конфиги
+*.env
+.env.*

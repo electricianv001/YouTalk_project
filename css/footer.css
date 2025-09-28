@@ -1,0 +1,152 @@
+/* Общая обертка */
+.footer {
+  background-color: var(--footer-bg);
+  color: var(--footer-text);
+  padding: 40px 0 24px;
+  font-family: var(--font-family);
+}
+
+.footer__container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 40px;
+  align-items: start;
+}
+
+/* Меню и колонки */
+.footer__menu {
+  display: flex;
+  gap: 40px;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.footer__column {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footer__column a {
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-16);
+  line-height: var(--lh-150);
+  color: var(--footer-text);
+  text-decoration: none;
+}
+
+.footer__column a:hover {
+  text-decoration: underline;
+}
+
+/* Подписка */
+.footer__subscribe-title {
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-18);
+  line-height: var(--lh-144);
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.footer__form {
+  display: flex;
+  max-width: 340px;
+  margin-bottom: 12px;
+  max-width: 384px;
+  w100%;
+}
+
+.footer__form input {
+  flex-grow: 1;
+  padding: 12px 16px;
+  border-radius: var(--radius-sm) 0 0 var(--radius-sm);
+  border: none;
+  font-size: var(--fs-14);
+}
+
+.footer__form button {
+  background-color: var(--clr-accent);
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer__form button img {
+  width: 64px;
+  height: 48px;
+}
+
+.footer__policy {
+  font-size: var(--fs-12);
+  color: var(--footer-muted);
+  line-height: var(--lh-150);
+  letter-spacing: var(--ls-02);
+  max-width: 486px;
+  width: 100%;
+}
+
+/* Соцсети */
+.footer__social {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+  margin-bottom: 10px;
+}
+
+.footer__sk {
+  max-width: 220px;
+  height: auto;
+  width: 100%;
+}
+
+.footer__social-icons {
+  display: flex;
+  gap: 16px;
+}
+
+.footer__social-icons img {
+  width: 32px;
+  height: 32px;
+  transition: opacity 0.2s ease;
+}
+
+.footer__social-icons a:hover img {
+  opacity: 0.7;
+}
+
+/* Нижняя строка */
+.footer__bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer__bottom-container {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 52px;
+  font-size: var(--fs-14);
+  line-height: var(--lh-143);
+  color: var(--footer-text);
+}
+
+.footer__bottom-container p {
+  margin: 0;
+  padding-top: 10px;
+}
+
+.footer__bottom-container a {
+  color: var(--footer-text);
+  text-decoration: none;
+}
+
+.footer__bottom-container a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,138 @@
+/* ========================== */
+/*        CSS Variables       */
+/* ========================== */
+:root {
+  /* Шрифт */
+  --font-family: "Montserrat", sans-serif;
+
+  /* Цвета */
+  --general-bg: #ffffff;
+  --general-text: #333333;
+  --clr-text-muted: #494949;
+  --clr-text-light: #868686;
+  --clr-accent: #16c8bb;
+  --clr-footer-bg: #2963a3;
+  --clr-white: #ffffff;
+
+  /* Размеры */
+  --max-width: 1200px;
+
+  /* Типографика */
+  --fs-12: 12px;
+  --fs-14: 14px;
+  --fs-16: 16px;
+  --fs-18: 18px;
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  --lh-114: 114%;
+  --lh-143: 143%;
+  --lh-144: 144%;
+  --lh-150: 150%;
+
+  --ls-02: 0.02em;
+
+  /* UI */
+  --radius-sm: 4px;
+  --btn-height: 48px;
+  --btn-width: 182px;
+  --btn-padding: 12px 16px;
+
+  --footer-bg: #2963a3;
+  --footer-text: #ffffff;
+  --footer-muted: rgba(255, 255, 255, 0.7);
+  --footer-accent: #03b2a5;
+}
+
+/* ========================== */
+/*        Base Styles         */
+/* ========================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  /* background-color: var(--general-bg); */
+  color: var(--general-text);
+  overflow-x: hidden;
+  line-height: 1.6;
+  position: relative;
+}
+
+/* ========================== */
+/*          Layout            */
+/* ========================== */
+.wrapper {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* .wrapper::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1440px;
+  height: 100%;
+  background: url("../maket/mockup.png") no-repeat top center;
+  background-size: 1440px auto;
+  opacity: 0.5;
+  pointer-events: none;
+  z-index: -1;
+} */
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.section {
+  padding: 40px 0;
+}
+
+/* ========================== */
+/*        Headings            */
+/* ========================== */
+h1 {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 117%;
+  color: #333;
+  margin: 20px auto;
+}
+
+.btn {
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-16);
+  line-height: var(--lh-150);
+  color: var(--clr-white);
+  background-color: #35b3a9;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: var(--btn-padding);
+  width: var(--btn-width);
+  height: var(--btn-height);
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #029386;
+}

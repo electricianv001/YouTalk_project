@@ -1,0 +1,51 @@
+.breadcrumbs {
+  padding: 8px 0;
+  overflow: hidden;
+}
+
+.breadcrumbs__list {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 8px;
+  font-size: var(--fs-14);
+  color: var(--clr-text-light);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.breadcrumbs__item {
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.breadcrumbs__item span,
+.breadcrumbs__item a {
+  display: inline;
+  max-width: none;
+  overflow: visible;
+  text-overflow: initial;
+  white-space: normal;
+}
+
+/* Применяем обрезку ТОЛЬКО к третьему элементу */
+.breadcrumbs__item:nth-child(3) {
+  flex: 1; /* занимает оставшееся место */
+  min-width: 0;
+}
+
+.breadcrumbs__item:nth-child(3) span {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.breadcrumbs__item + .breadcrumbs__item::before {
+  content: ">";
+  margin: 0 6px;
+  color: var(--clr-text-light);
+}
